@@ -1,0 +1,32 @@
+# Default reviewers for the Point-3lank SchoolarlyQ repository
+* @Point-3lank/maintainers
+
+# Repository and automation configuration
+.github/ @Point-3lank/maintainers
+package.json @Point-3lank/maintainers
+yarn.lock @Point-3lank/maintainers
+
+# Application source
+src/actions/ @Point-3lank/maintainers
+src/api/ @Point-3lank/maintainers
+src/app/ @Point-3lank/maintainers
+src/models/ @Point-3lank/maintainers
+src/repository/ @Point-3lank/maintainers
+src/services/ @Point-3lank/maintainers
+src/utils/auth.ts @Point-3lank/security
+src/config/mongo.ts @Point-3lank/security
+src/config/logger.ts @Point-3lank/security
+src/utils/db.ts @Point-3lank/security
+
+# Tests
+playwright.config.ts @Point-3lank/maintainers
+tests/ @Point-3lank/maintainers
+
+# Public policy and community files
+CODE_OF_CONDUCT.md @Point-3lank/project-leads
+CONTRIBUTING.md @Point-3lank/project-leads
+DISCLAIMER.md @Point-3lank/project-leads
+PRIVACY_POLICY.md @Point-3lank/project-leads
+SECURITY.md @Point-3lank/security
+TERMS_OF_SERVICE.md @Point-3lank/project-leads
+LICENSE @Point-3lank/project-leads
