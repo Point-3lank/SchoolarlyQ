@@ -7,7 +7,7 @@
 
 SchoolarlyQ is a platform designed to help students and educators manage questions, answers, and learning resources efficiently. The platform offers robust tools for managing educational content, user interactions, and resource sharing.
 
-This repository is the school-led open-source initiative fork maintained by the [Point-3lank GitHub organization](https://github.com/Point-3lank). It is based on the original project created and led by [Bemdoo Maor](https://github.com/MaorBemdoo), available at [MaorBemdoo/SchoolarlyQ](https://github.com/MaorBemdoo/SchoolarlyQ).
+This repository is the NACOS-led open-source initiative fork maintained by the [Point-3lank GitHub organization](https://github.com/Point-3lank). It is based on the original project created and led by [Bemdoo Maor](https://github.com/MaorBemdoo), available at [MaorBemdoo/SchoolarlyQ](https://github.com/MaorBemdoo/SchoolarlyQ).
 
 ![SchoolarlyQ Hero Page](/public/hero-screenshot.png)
 
